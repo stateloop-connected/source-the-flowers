@@ -37,28 +37,33 @@ No prior game dev experience required. Just an idea and a willingness to iterate
 ## Tech Stack
 
 - **React 19** — UI and state management (hooks only, no external state libraries)
-- - **Vite** — Build tool and dev server
-  - - **No UI libraries** — All styling is custom to achieve the retro CRT terminal aesthetic
-    - - **No backend** — Everything runs client-side
-     
-      - ## How to Run
-     
-      - ```bash
-        cd ~/CodingProjects/Zombie\ Survival\ Game/the-flowers
-        npm install
-        npm run dev
-        ```
+- **Vite** — Build tool and dev server
+- **No UI libraries** — All styling is custom to achieve the retro CRT terminal aesthetic
+- **No backend** — Everything runs client-side
 
-        Then open [http://localhost:5173](http://localhost:5173) in your browser.
+## How to Run
 
-        ## Game Features
+```bash
+git clone https://github.com/DWG131313/the-flowers.git
+cd the-flowers
+npm install
+npm run dev
+```
 
-        - 10 rule-based event systems (bite checks, child birth, children, combat refusal, defection, pets, body burning, injury/illness timers, and more)
-        - - Weighted random event generation based on current game state
-          - - 8 procedurally generated survivors with names, ages, skills, trust, morale, and hidden states
-            - - Resource management (food, medicine, ammo, morale)
-              - - Retro CRT visual effects (scanlines, phosphor glow, flicker)
-                - - ASCII art event illustrations
-                  - - Difficulty modes
-                    - - Full game log tracking every decision
-                      - - Win/lose endgame summary
+Then open [http://localhost:5173](http://localhost:5173) in your browser.
+
+## Game Features
+
+- 10 rule-based event systems (bite checks, child birth, children, combat refusal, defection, pets, body burning, injury/illness timers, and more)
+- Weighted random event generation based on current game state
+- 8 procedurally generated survivors with names, ages, skills, trust, morale, and hidden states
+- Resource management (food, medicine, ammo, morale)
+- Retro CRT visual effects (scanlines, phosphor glow, flicker)
+- ASCII art event illustrations
+- Difficulty modes
+- Full game log tracking every decision
+- Win/lose endgame summary
+
+## License
+
+MIT — see [LICENSE](LICENSE).
